@@ -1,0 +1,68 @@
+[
+  {
+    "id": "55ae7010-5fa3-443d-b0da-029cfb31e898",
+    "name": "Kamal",
+    "totalPoints": 46,
+    "rank": 1
+  },
+  {
+    "id": "d96c95ec-4dba-4a1d-b7e9-4cfd587420e5",
+    "name": "Vikash",
+    "totalPoints": 16,
+    "rank": 2
+  },
+  {
+    "id": "f2ef68be-6ef3-4199-a191-4c08e686814e",
+    "name": "Rahul",
+    "totalPoints": 2,
+    "rank": 3
+  },
+  {
+    "id": "4e0fff86-4712-4a63-b522-da89cc63f2db",
+    "name": "Sanak",
+    "totalPoints": 0,
+    "rank": 4
+  },
+  {
+    "id": "bbd53f5a-672d-40df-884b-7317267c0052",
+    "name": "Priya",
+    "totalPoints": 0,
+    "rank": 5
+  },
+  {
+    "id": "4c78eda9-a707-4f6b-be14-bab5b1f98d01",
+    "name": "Amit",
+    "totalPoints": 0,
+    "rank": 6
+  },
+  {
+    "id": "ad311f3a-0229-4d6f-98ce-4147a095d183",
+    "name": "Sneha",
+    "totalPoints": 0,
+    "rank": 7
+  },
+  {
+    "id": "a5c25157-2793-4d6a-ad58-e31c536bcf8e",
+    "name": "Raj",
+    "totalPoints": 0,
+    "rank": 8
+  },
+  {
+    "id": "50575042-2455-4791-92e7-6e8c4228401c",
+    "name": "Neha",
+    "totalPoints": 0,
+    "rank": 9
+  },
+  {
+    "id": "711f98f7-9123-47a0-8d98-451bb07ca51f",
+    "name": "Anita",
+    "totalPoints": 0,
+    "rank": 10
+  },
+  {
+    "id": "5b6f2a33-aef3-480a-82ec-b29b1ac081e3",
+    "name": "rushikesh",
+    "totalPoints": 0,
+    "rank": 11
+  }
+]
